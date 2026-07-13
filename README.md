@@ -54,16 +54,9 @@
 
 ---
 
-### 📊 GitHub Stats
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Abdelrhman150&show_icons=true&theme=radium" alt="GitHub Stats" />
-  <br>
-  <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Abdelrhman150&layout=compact&theme=radium" alt="Top Languages" />
-</div>
 
----
+
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
