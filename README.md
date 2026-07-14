@@ -48,7 +48,7 @@
 
 ### 🚀 Featured Projects
 
-- **University Indoor Navigation System**: A full-stack navigation app with an A* pathfinding algorithm, routing logic in Flask, and a React frontend.
+- **UniMap**: A Google Maps-like indoor navigation application for university buildings with multi-floor support, A* pathfinding algorithm, and real-time room occupancy checking.
 - **FreeBeats**: A music streaming & database system utilizing complex SQL schemas, RBAC, and advanced queries (Python & SQL Server).
 - **Hospital Management System**: Built with Java Servlets and Tomcat using layered architecture principles, OOP, and DAO-based database interaction.
 
