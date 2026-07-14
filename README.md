@@ -15,12 +15,12 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 I'm a third-year **Computer Science** student (Cybersecurity Track) at the **Egypt University of Informatics (EUI)**.
-- 🔭 I’m currently focused on **Backend Development, REST APIs, and Database Design**.
-- 🌱 I have experience building scalable systems using **Python, Java, and C++**.
-- 🏆 I'm an **ACPC Participant** (Competitive Programming) and an **EUI Ambassador**.
-- 💬 Ask me about **System Design, OOP, and Data Structures & Algorithms**.
-- ⚡ Fun fact: **I love algorithmic problem solving and building structured software systems!**
+-  I'm a third-year **Computer Science** student (Cybersecurity Track) at the **Egypt University of Informatics (EUI)**.
+-  I’m currently focused on **Backend Development, REST APIs, and Database Design**.
+-  I have experience building scalable systems using **Python, Java, and C++**.
+-  I'm an **ACPC Participant** (Competitive Programming) and an **EUI Ambassador**.
+-  Ask me about **System Design, OOP, and Data Structures & Algorithms**.
+
 
 ---
 
